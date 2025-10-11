@@ -1,0 +1,15 @@
+{
+  "name": "ふちわき歯科クリニック",
+  "short_name": "ふちわき歯科",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#FAFAFA",
+  "theme_color": "#2E7D7A",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ]
+}

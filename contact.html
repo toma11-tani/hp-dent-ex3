@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お問い合わせ・WEB予約 | ふちわき歯科クリニック</title>
+  <meta name="description" content="ふちわき歯科クリニックのWEB予約・お問い合わせページ。フォームからご相談・ご予約を承ります。">
+  <meta name="theme-color" content="#2E7D7A">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="お問い合わせ・WEB予約 | ふちわき歯科クリニック">
+  <meta property="og:description" content="WEB予約ボタンとお問い合わせフォームから、ご相談・ご予約を24時間受付しています。">
+  <meta property="og:url" content="https://example.com/contact.html">
+  <meta property="og:image" content="https://example.com/assets/img/ogp.jpg">
+  <link rel="icon" href="favicon.ico">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="page page--contact">
+  <a class="skip-link" href="#main">本文へスキップ</a>
+  <header class="site-header" role="banner">
+    <div class="site-header__inner">
+      <a class="site-header__logo" href="index.html">
+        <img src="assets/img/placeholder.svg" alt="ふちわき歯科クリニックロゴ" width="160" height="60" loading="lazy">
+      </a>
+      <div class="site-header__contact">
+        <div class="site-header__tel">お電話：<a data-field="tel" href="tel:075-000-0000">075-000-0000</a></div>
+        <a class="btn btn--accent" href="contact.html">WEB予約</a>
+      </div>
+      <button class="site-header__toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="global-nav">
+        <span class="visually-hidden">メニューを開く</span>
+      </button>
+      <nav id="global-nav" class="site-nav" data-nav aria-label="グローバルナビゲーション">
+        <div class="site-nav__panel">
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" href="index.html">ホーム</a></li>
+            <li><a class="site-nav__link" href="services.html">診療案内</a></li>
+            <li><a class="site-nav__link" href="doctor.html">医師・スタッフ</a></li>
+            <li><a class="site-nav__link" href="clinic.html">クリニック案内</a></li>
+            <li><a class="site-nav__link" href="faq.html">よくある質問</a></li>
+            <li><a class="site-nav__link" href="news.html">お知らせ</a></li>
+            <li><a class="site-nav__link" href="contact.html">予約・お問い合わせ</a></li>
+          </ul>
+          <div class="site-nav__cta">
+            <a class="btn" href="contact.html">WEB予約</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumbs" aria-label="パンくずリスト">
+    <ol class="breadcrumbs__list">
+      <li class="breadcrumbs__item"><a href="index.html">ホーム</a></li>
+      <li class="breadcrumbs__item" aria-current="page">お問い合わせ・WEB予約</li>
+    </ol>
+  </nav>
+
+  <main id="main" tabindex="-1">
+    <section class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <h1 class="section__title" id="contact-heading">お問い合わせ・WEB予約</h1>
+        <p class="section__lead">WEBからのご予約は24時間受付中です。お急ぎの場合はお電話にてお問い合わせください。</p>
+        <div class="contact-cta">
+          <p><strong>WEB予約はこちら</strong></p>
+          <a class="btn" href="#">外部予約システムを開く</a>
+          <p class="text-muted">※別サイトの予約フォームが開きます。</p>
+        </div>
+        <div class="card">
+          <h2 class="card__title">お問い合わせフォーム</h2>
+          <form class="form" data-form novalidate>
+            <div class="form__group">
+              <label class="form__label" for="name">お名前<span aria-hidden="true">*</span></label>
+              <input class="form__input" id="name" name="name" type="text" data-required aria-required="true">
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="kana">ふりがな<span aria-hidden="true">*</span></label>
+              <input class="form__input" id="kana" name="kana" type="text" data-required aria-required="true">
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="email">メールアドレス<span aria-hidden="true">*</span></label>
+              <input class="form__input" id="email" name="email" type="email" data-required data-type="email" aria-required="true">
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="phone">お電話番号</label>
+              <input class="form__input" id="phone" name="phone" type="tel" pattern="[0-9\-]*">
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="type">お問い合わせ種別<span aria-hidden="true">*</span></label>
+              <select class="form__select" id="type" name="type" data-required aria-required="true">
+                <option value="">選択してください</option>
+                <option value="reservation">診療予約について</option>
+                <option value="treatment">治療内容について</option>
+                <option value="payment">費用・お支払いについて</option>
+                <option value="others">その他</option>
+              </select>
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="message">お問い合わせ内容<span aria-hidden="true">*</span></label>
+              <textarea class="form__textarea" id="message" name="message" rows="6" data-required aria-required="true"></textarea>
+            </div>
+            <div class="form__group">
+              <div class="checkbox">
+                <input id="privacy" type="checkbox" data-consent>
+                <label for="privacy">個人情報の取り扱いに同意します<span aria-hidden="true">*</span></label>
+              </div>
+            </div>
+            <div class="form__actions">
+              <button class="btn" type="submit">送信する</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container site-footer__grid">
+      <div>
+        <h2 class="site-footer__title">医院情報</h2>
+        <p><span data-field="clinic-name">ふちわき歯科クリニック</span></p>
+        <p>住所：<span data-field="address">京都市中京区○○町1-2-3</span></p>
+        <p>電話：<a data-field="tel" href="tel:075-000-0000">075-000-0000</a></p>
+        <p><a href="https://maps.google.com" target="_blank" rel="noopener">Google Mapで見る</a></p>
+      </div>
+      <div>
+        <h2 class="site-footer__title">診療時間</h2>
+        <table class="site-footer__hours" aria-label="診療時間">
+          <thead>
+            <tr><th>曜日</th><th>午前</th><th>午後</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">月〜金</th><td>9:30〜13:00</td><td>14:30〜19:00</td></tr>
+            <tr><th scope="row">土</th><td>9:30〜13:00</td><td>14:30〜17:00</td></tr>
+            <tr><th scope="row">日・祝</th><td colspan="2">休診</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <h2 class="site-footer__title">各種リンク</h2>
+        <ul>
+          <li><a href="services.html">診療案内</a></li>
+          <li><a href="doctor.html">医師・スタッフ</a></li>
+          <li><a href="clinic.html">クリニック案内</a></li>
+          <li><a href="contact.html">WEB予約・お問い合わせ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <div class="tag-list">
+        <a class="badge" href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+        <a class="badge" href="https://line.me" target="_blank" rel="noopener">LINE</a>
+      </div>
+      <p>© <span data-field="clinic-name">ふちわき歯科クリニック</span>. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <nav class="cta-bar" data-cta-bar aria-label="固定コンタクトバー">
+    <a class="cta-bar__link" data-field="tel" href="tel:075-000-0000">電話する</a>
+    <a class="cta-bar__link" href="contact.html">WEB予約</a>
+    <a class="cta-bar__link" href="clinic.html">アクセス</a>
+  </nav>
+
+  <div class="modal" data-modal role="alertdialog" aria-labelledby="modal-title" aria-modal="true">
+    <div class="modal__dialog">
+      <h2 id="modal-title">送信が完了しました</h2>
+      <p>お問い合わせいただきありがとうございます。内容を確認後、担当者よりご連絡いたします。</p>
+      <button class="btn" type="button" data-modal-close>閉じる</button>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

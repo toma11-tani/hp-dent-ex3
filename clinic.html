@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>クリニック案内 | ふちわき歯科クリニック</title>
+  <meta name="description" content="ふちわき歯科クリニックの院内設備・診療時間・アクセス情報。バリアフリー設計で通いやすい歯医者です。">
+  <meta name="theme-color" content="#2E7D7A">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="クリニック案内 | ふちわき歯科クリニック">
+  <meta property="og:description" content="院内設備やアクセス、診療時間、バリアフリー情報をご紹介します。">
+  <meta property="og:url" content="https://example.com/clinic.html">
+  <meta property="og:image" content="https://example.com/assets/img/ogp.jpg">
+  <link rel="icon" href="favicon.ico">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="page page--clinic">
+  <a class="skip-link" href="#main">本文へスキップ</a>
+  <header class="site-header" role="banner">
+    <div class="site-header__inner">
+      <a class="site-header__logo" href="index.html">
+        <img src="assets/img/placeholder.svg" alt="ふちわき歯科クリニックロゴ" width="160" height="60" loading="lazy">
+      </a>
+      <div class="site-header__contact">
+        <div class="site-header__tel">お電話：<a data-field="tel" href="tel:075-000-0000">075-000-0000</a></div>
+        <a class="btn btn--accent" href="contact.html">WEB予約</a>
+      </div>
+      <button class="site-header__toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="global-nav">
+        <span class="visually-hidden">メニューを開く</span>
+      </button>
+      <nav id="global-nav" class="site-nav" data-nav aria-label="グローバルナビゲーション">
+        <div class="site-nav__panel">
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" href="index.html">ホーム</a></li>
+            <li><a class="site-nav__link" href="services.html">診療案内</a></li>
+            <li><a class="site-nav__link" href="doctor.html">医師・スタッフ</a></li>
+            <li><a class="site-nav__link" href="clinic.html">クリニック案内</a></li>
+            <li><a class="site-nav__link" href="faq.html">よくある質問</a></li>
+            <li><a class="site-nav__link" href="news.html">お知らせ</a></li>
+            <li><a class="site-nav__link" href="contact.html">予約・お問い合わせ</a></li>
+          </ul>
+          <div class="site-nav__cta">
+            <a class="btn" href="contact.html">WEB予約</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumbs" aria-label="パンくずリスト">
+    <ol class="breadcrumbs__list">
+      <li class="breadcrumbs__item"><a href="index.html">ホーム</a></li>
+      <li class="breadcrumbs__item" aria-current="page">クリニック案内</li>
+    </ol>
+  </nav>
+
+  <main id="main" tabindex="-1">
+    <section class="section" aria-labelledby="clinic-heading">
+      <div class="container">
+        <h1 class="section__title" id="clinic-heading">クリニック案内</h1>
+        <p class="section__lead">清潔で安心できる院内環境と、通いやすい立地。設備とアクセス情報をご紹介します。</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="equipment-heading">
+      <div class="container">
+        <h2 class="section__title" id="equipment-heading">院内設備</h2>
+        <div class="gallery">
+          <figure class="gallery__item">
+            <img src="assets/img/placeholder.svg" alt="滅菌器の写真（ダミー）" width="360" height="240" loading="lazy">
+            <figcaption>クラスB滅菌器</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <img src="assets/img/placeholder.svg" alt="デジタルレントゲンの写真（ダミー）" width="360" height="240" loading="lazy">
+            <figcaption>デジタルレントゲン</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <img src="assets/img/placeholder.svg" alt="口腔内カメラの写真（ダミー）" width="360" height="240" loading="lazy">
+            <figcaption>口腔内カメラ</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <img src="assets/img/placeholder.svg" alt="カウンセリングスペースの写真（ダミー）" width="360" height="240" loading="lazy">
+            <figcaption>個室カウンセリングスペース</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="hours-heading">
+      <div class="container">
+        <h2 class="section__title" id="hours-heading">診療時間</h2>
+        <table class="site-footer__hours" aria-describedby="hours-note">
+          <caption class="visually-hidden">診療時間表</caption>
+          <thead>
+            <tr><th>曜日</th><th>午前</th><th>午後</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">月〜金</th><td>9:30〜13:00</td><td>14:30〜19:00</td></tr>
+            <tr><th scope="row">土</th><td>9:30〜13:00</td><td>14:30〜17:00</td></tr>
+            <tr><th scope="row">日・祝</th><td colspan="2">休診</td></tr>
+          </tbody>
+        </table>
+        <p id="hours-note" class="text-muted">最終受付は診療終了の30分前です。急な痛みなど緊急の場合はまずお電話ください。</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="access-heading">
+      <div class="container grid-two">
+        <div class="card">
+          <h2 class="card__title" id="access-heading">アクセス</h2>
+          <p><strong>住所：</strong><span data-field="address">京都市中京区○○町1-2-3</span></p>
+          <p><strong>最寄駅：</strong>地下鉄○○線「○○駅」徒歩3分</p>
+          <p><strong>バス：</strong>市バス「○○町」下車 徒歩1分</p>
+          <p><strong>駐車場：</strong>提携コインパーキング2台分あり（サービス券発行）</p>
+          <p><a class="btn btn--outline" href="https://maps.google.com" target="_blank" rel="noopener">Google Mapで開く</a></p>
+        </div>
+        <div class="card">
+          <h2 class="card__title">駅からの道順</h2>
+          <ol class="timeline">
+            <li class="timeline__item"><span class="timeline__step">1</span>改札を出て北口へ。</li>
+            <li class="timeline__item"><span class="timeline__step">2</span>正面の横断歩道を渡り、商店街を直進。</li>
+            <li class="timeline__item"><span class="timeline__step">3</span>二つ目の交差点を右折すると、左手に当院が見えます。</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="barrierfree-heading">
+      <div class="container card">
+        <h2 class="card__title" id="barrierfree-heading">バリアフリーへの配慮</h2>
+        <ul class="feature-list">
+          <li class="feature-list__item">
+            <span class="feature-list__icon" aria-hidden="true">1</span>
+            <div>
+              <h3>段差の少ない入口</h3>
+              <p class="text-muted">スロープ付きの入口で、ベビーカーや車椅子でもスムーズにご来院いただけます。</p>
+            </div>
+          </li>
+          <li class="feature-list__item">
+            <span class="feature-list__icon" aria-hidden="true">2</span>
+            <div>
+              <h3>広々とした診療室</h3>
+              <p class="text-muted">ユニット周りに十分なスペースを確保し、介助が必要な方も安心して診療を受けられます。</p>
+            </div>
+          </li>
+          <li class="feature-list__item">
+            <span class="feature-list__icon" aria-hidden="true">3</span>
+            <div>
+              <h3>おむつ交換台付きトイレ</h3>
+              <p class="text-muted">小さなお子さま連れの方にも安心してご利用いただけるよう、ベビーケアルームを備えています。</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container site-footer__grid">
+      <div>
+        <h2 class="site-footer__title">医院情報</h2>
+        <p><span data-field="clinic-name">ふちわき歯科クリニック</span></p>
+        <p>住所：<span data-field="address">京都市中京区○○町1-2-3</span></p>
+        <p>電話：<a data-field="tel" href="tel:075-000-0000">075-000-0000</a></p>
+        <p><a href="https://maps.google.com" target="_blank" rel="noopener">Google Mapで見る</a></p>
+      </div>
+      <div>
+        <h2 class="site-footer__title">診療時間</h2>
+        <table class="site-footer__hours" aria-label="診療時間">
+          <thead>
+            <tr><th>曜日</th><th>午前</th><th>午後</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">月〜金</th><td>9:30〜13:00</td><td>14:30〜19:00</td></tr>
+            <tr><th scope="row">土</th><td>9:30〜13:00</td><td>14:30〜17:00</td></tr>
+            <tr><th scope="row">日・祝</th><td colspan="2">休診</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <h2 class="site-footer__title">各種リンク</h2>
+        <ul>
+          <li><a href="services.html">診療案内</a></li>
+          <li><a href="doctor.html">医師・スタッフ</a></li>
+          <li><a href="clinic.html">クリニック案内</a></li>
+          <li><a href="contact.html">WEB予約・お問い合わせ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <div class="tag-list">
+        <a class="badge" href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+        <a class="badge" href="https://line.me" target="_blank" rel="noopener">LINE</a>
+      </div>
+      <p>© <span data-field="clinic-name">ふちわき歯科クリニック</span>. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <nav class="cta-bar" data-cta-bar aria-label="固定コンタクトバー">
+    <a class="cta-bar__link" data-field="tel" href="tel:075-000-0000">電話する</a>
+    <a class="cta-bar__link" href="contact.html">WEB予約</a>
+    <a class="cta-bar__link" href="clinic.html">アクセス</a>
+  </nav>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

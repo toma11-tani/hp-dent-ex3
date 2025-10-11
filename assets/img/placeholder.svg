@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder Image</title>
+  <desc id="desc">Simple placeholder graphic for dental clinic website</desc>
+  <rect width="800" height="600" fill="#e5f4f3"/>
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#2E7D7A">Dental Clinic</text>
+</svg>
